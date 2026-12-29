@@ -1,16 +1,19 @@
-## Hi there 👋
+Привіт, я Анна
 
-<!--
-**gbielanova/gbielanova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Працюю в **QA**, зараз навчаюся на курсі з **бізнес-аналізу** і хочу перейти в цей напрям.
 
-Here are some ideas to get you started:
+У цьому репозиторії зберігаю *навчальні матеріали та практичні завдання*.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Що вже вмію
+
+- Аналізувати вимоги з погляду **тестування**
+- Описувати сценарії у форматі *Gherkin*
+- Працювати з API та писати базові SQL-запити
+
+Раніше також мала досвід у ролях BA та Product Owner, тепер **оновлюю і систематизую** ці знання.
+
+## Що вивчаю
+
+1. Збір та документування вимог
+2. Моделювання процесів
+3. Git і GitHub
